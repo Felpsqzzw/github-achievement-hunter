@@ -1,0 +1,28 @@
+name: Bug
+description: Algo não funciona como deveria
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu
+      description: Inclua o login consultado, se for o caso, e a mensagem de erro.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que você esperava
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abra /u/octocat
+        2. ...
+  - type: input
+    id: browser
+    attributes:
+      label: Navegador e sistema
