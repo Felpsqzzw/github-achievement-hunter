@@ -28,14 +28,14 @@ Relatório vivo da Operação Achievement Hunter. Cada sessão de trabalho acres
 
 **Observações honestas**
 
-- A contagem de PRs mesclados da conta inclui 6 PRs gerados por script no repositório `achievements-lab`, antes de o projeto adotar a regra de só contribuições reais. Esses PRs não contam como progresso da operação.
+- Antes de o projeto adotar a regra de só contribuições reais, um script gerou 6 PRs artificiais no repositório `achievements-lab`. O repositório foi apagado em 2026-12-02, e esses PRs saíram da contagem.
 
 ## Situação das conquistas (Felpsqzzw)
 
 | Conquista | Situação | Caminho legítimo |
 | --- | --- | --- |
 | Quickdraw | ✅ Conquistada | — |
-| Pull Shark | ⏳ Critério atingido, aguardando o GitHub | PRs reais neste projeto e em projetos externos |
+| Pull Shark | ⏳ 5 PRs mesclados no perfil; o GitHub ainda não mostrou o badge | PRs reais neste projeto e em projetos externos |
 | YOLO | ❌ | Um PR próprio, validado pelo CI, mesclado sem review, documentado |
 | Pair Extraordinaire | ❌ | Desenvolvimento conjunto com colaboradores humanos |
 | Galaxy Brain | ❌ | Respostas técnicas em Discussions |
